@@ -6,7 +6,6 @@ try
     SmtpClient smtpClient = new SmtpClient("localhost", 1025);  // MailHog listens on port 1025 for SMTP
 
     // Create the email message
-
     MailAddress senderAddress = new MailAddress("sender@example.com");
     MailAddress recipientAddress = new MailAddress("recipient@example.com");
 
